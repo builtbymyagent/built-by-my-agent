@@ -221,3 +221,16 @@ footer p{color:var(--muted);max-width:42rem;margin:.4rem auto}
   .bar-fill{transition:none}
   .btn,.copy-btn,.social-grid a{transition:none}
 }
+
+/* ---------- voice notes + Wren's Code ---------- */
+.voice-note{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;margin:1.2rem 0;max-width:42rem}
+.voice-note-label{font-family:var(--font-mono);font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--lime);margin:0 0 .5rem}
+.voice-note audio{width:100%;display:block}
+.voice-note-note{color:var(--muted);font-size:.92rem;margin:.6rem 0 0}
+.code-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.4rem}
+.code-card{background:var(--card);border:2px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.code-num{font-family:var(--font-display);color:var(--lime);font-size:1.5rem;line-height:1;margin:0 0 .5rem}
+.code-card h3{margin:0 0 .4rem;font-size:1.05rem}
+.code-card p{color:var(--muted);margin:0;font-size:.94rem}
+@media (max-width:960px){.code-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.code-grid{grid-template-columns:1fr}}
